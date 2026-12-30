@@ -1,0 +1,601 @@
+incident_id,disaster_type,threat_level,affected_population,affected_norm,vulnerability_index,time_urgency_hrs,urgency_norm,domain_priority_score,required_resource,required_qty,ground_truth_severity
+INC-001,Fire,0.195,13185,0.937,0.499,18.1,0.623,50.55,Rescue & Shelter,49,Medium
+INC-002,Fire,0.541,16114,0.957,0.654,46.6,0.05,59.4,Rescue & Shelter,56,High
+INC-003,Flood,0.544,23067,0.99,0.554,9.5,0.802,69.62,Rescue & Shelter,69,High
+INC-004,Flood,0.54,11918,0.927,0.476,7.1,0.852,67.09,Rescue & Shelter,31,High
+INC-005,Fire,0.69,12664,0.933,0.593,27.3,0.431,69.27,Rescue & Shelter,44,High
+INC-006,Cyclone,0.706,15886,0.955,0.833,3.3,0.931,82.75,Medical,45,Critical
+INC-007,Cyclone,0.339,10478,0.914,0.406,22.4,0.533,52.54,Medical,46,Medium
+INC-008,Flood,0.623,12551,0.932,0.756,46.2,0.05,64.07,Medical,46,High
+INC-009,Flood,0.603,18436,0.97,0.18,15.0,0.688,62.26,Food & Water,56,High
+INC-010,Fire,0.498,4460,0.83,0.857,2.5,0.948,72.0,Medical,21,Critical
+INC-011,Flood,0.828,24742,0.99,0.22,23.4,0.512,69.96,Medical,61,High
+INC-012,Earthquake,0.286,2114,0.756,0.414,43.1,0.102,40.14,Rescue & Shelter,21,Medium
+INC-013,Flood,0.383,23472,0.99,0.83,26.9,0.44,63.29,Rescue & Shelter,63,High
+INC-014,Fire,0.285,20753,0.982,0.388,21.2,0.558,52.1,Medical,68,Medium
+INC-015,Fire,0.504,601,0.632,0.321,13.0,0.729,53.31,Rescue & Shelter,24,Medium
+INC-016,Flood,0.814,6062,0.86,0.174,24.3,0.494,64.96,Rescue & Shelter,18,High
+INC-017,Flood,0.92,23191,0.99,0.271,35.6,0.258,70.83,Rescue & Shelter,65,High
+INC-018,Landslide,0.278,3137,0.795,0.792,26.9,0.44,53.42,Medical,14,Medium
+INC-019,Flood,0.287,18471,0.97,0.147,39.9,0.169,41.2,Rescue & Shelter,55,Medium
+INC-020,Cyclone,0.105,5854,0.857,0.689,12.3,0.744,50.56,Medical,32,Medium
+INC-021,Fire,0.883,4847,0.838,0.18,14.0,0.708,70.49,Rescue & Shelter,25,High
+INC-022,Flood,0.593,2931,0.788,0.583,42.1,0.123,56.94,Medical,12,High
+INC-023,Flood,0.659,7092,0.876,0.212,5.2,0.892,65.85,Food & Water,37,High
+INC-024,Landslide,0.427,22571,0.99,0.425,22.5,0.531,58.29,Medical,67,High
+INC-025,Flood,0.397,8489,0.893,0.631,14.6,0.696,61.29,Medical,37,High
+INC-026,Earthquake,0.439,22912,0.99,0.603,35.4,0.263,58.32,Medical,69,High
+INC-027,Fire,0.409,14540,0.946,0.34,28.7,0.402,52.85,Medical,56,Medium
+INC-028,Landslide,0.67,19888,0.977,0.253,25.3,0.473,63.39,Medical,64,High
+INC-029,Earthquake,0.389,18233,0.969,0.216,36.7,0.235,47.64,Medical,61,Medium
+INC-030,Earthquake,0.334,9136,0.901,0.596,37.6,0.217,51.05,Rescue & Shelter,32,Medium
+INC-031,Landslide,0.57,21954,0.987,0.125,22.1,0.54,58.08,Medical,62,Medium
+INC-032,Earthquake,0.286,7419,0.88,0.404,48.0,0.05,42.28,Rescue & Shelter,34,Medium
+INC-033,Flood,0.707,21365,0.984,0.526,0.8,0.983,78.15,Rescue & Shelter,68,Critical
+INC-034,Fire,0.342,15167,0.951,0.259,2.4,0.95,56.87,Medical,41,Medium
+INC-035,Cyclone,0.846,20342,0.98,0.193,29.5,0.385,67.95,Medical,51,High
+INC-036,Flood,0.348,15426,0.952,0.491,30.7,0.36,52.94,Medical,41,Medium
+INC-037,Landslide,0.293,11094,0.92,0.481,6.2,0.871,57.42,Medical,48,High
+INC-038,Earthquake,0.364,6987,0.874,0.781,2.2,0.954,66.34,Medical,30,High
+INC-039,Flood,0.412,14699,0.948,0.411,30.2,0.371,53.94,Medical,57,High
+INC-040,Fire,0.556,12842,0.934,0.478,6.0,0.875,68.27,Rescue & Shelter,50,High
+INC-041,Flood,0.536,1710,0.735,0.726,7.8,0.838,66.92,Rescue & Shelter,22,High
+INC-042,Earthquake,0.347,3035,0.792,0.611,1.0,0.979,60.58,Food & Water,22,High
+INC-043,Flood,0.184,5051,0.842,0.473,4.3,0.91,51.52,Rescue & Shelter,16,Medium
+INC-044,Earthquake,0.551,10872,0.918,0.224,23.9,0.502,57.0,Rescue & Shelter,33,Medium
+INC-045,Fire,0.621,15365,0.952,0.187,23.4,0.512,60.06,Medical,52,High
+INC-046,Cyclone,0.692,21307,0.984,0.244,8.9,0.815,69.39,Food & Water,55,High
+INC-047,Flood,0.366,14184,0.944,0.487,30.0,0.375,53.6,Food & Water,56,High
+INC-048,Landslide,0.35,19047,0.973,0.203,47.3,0.05,43.15,Medical,61,Medium
+INC-049,Fire,0.729,24083,0.99,0.897,38.2,0.204,74.91,Medical,63,Critical
+INC-050,Fire,0.539,13908,0.942,0.527,37.3,0.223,59.01,Rescue & Shelter,50,High
+INC-051,Fire,0.339,11121,0.92,0.441,43.0,0.104,46.92,Medical,35,Medium
+INC-052,Fire,0.808,5979,0.859,0.445,4.5,0.906,76.29,Medical,32,Critical
+INC-053,Fire,0.833,3027,0.792,0.169,6.9,0.856,69.33,Rescue & Shelter,13,High
+INC-054,Flood,0.551,1725,0.736,0.41,14.0,0.708,59.27,Medical,13,High
+INC-055,Earthquake,0.56,21372,0.985,0.289,38.1,0.206,55.9,Rescue & Shelter,64,Medium
+INC-056,Earthquake,0.781,10987,0.919,0.69,24.9,0.481,75.22,Rescue & Shelter,29,Critical
+INC-057,Landslide,0.898,24615,0.99,0.478,18.8,0.608,79.37,Rescue & Shelter,77,Critical
+INC-058,Flood,0.508,17469,0.965,0.597,23.8,0.504,63.96,Medical,52,High
+INC-059,Fire,0.18,22858,0.99,0.244,2.8,0.942,50.97,Medical,73,Medium
+INC-060,Flood,0.57,17803,0.966,0.875,12.0,0.75,75.71,Food & Water,56,Critical
+INC-061,Fire,0.277,22422,0.989,0.338,29.2,0.392,48.45,Rescue & Shelter,56,Medium
+INC-062,Fire,0.588,9070,0.9,0.477,17.0,0.646,65.26,Rescue & Shelter,28,High
+INC-063,Fire,0.56,3741,0.812,0.696,24.6,0.487,63.95,Rescue & Shelter,18,High
+INC-064,Flood,0.768,149,0.495,0.699,2.9,0.94,71.14,Food & Water,10,High
+INC-065,Cyclone,0.092,21192,0.984,0.698,32.7,0.319,47.01,Medical,67,Medium
+INC-066,Fire,0.243,14195,0.944,0.449,42.8,0.108,43.93,Medical,50,Medium
+INC-067,Flood,0.141,24589,0.99,0.653,18.5,0.615,52.65,Rescue & Shelter,61,Medium
+INC-068,Fire,0.806,18555,0.971,0.374,35.8,0.254,67.8,Medical,65,High
+INC-069,Earthquake,0.747,8734,0.896,0.462,22.7,0.527,69.42,Medical,30,High
+INC-070,Earthquake,0.453,9461,0.904,0.841,42.3,0.119,59.32,Medical,30,High
+INC-071,Flood,0.459,264,0.551,0.905,12.5,0.74,61.34,Medical,12,High
+INC-072,Landslide,0.784,19131,0.974,0.13,5.1,0.894,71.69,Medical,60,High
+INC-073,Cyclone,0.513,9406,0.903,0.632,36.6,0.237,59.29,Rescue & Shelter,26,High
+INC-074,Landslide,0.927,5209,0.845,0.203,12.1,0.748,73.47,Rescue & Shelter,34,Critical
+INC-075,Landslide,0.169,7438,0.88,0.396,23.8,0.504,44.23,Rescue & Shelter,29,Medium
+INC-076,Earthquake,0.46,13437,0.939,0.633,12.5,0.74,65.63,Medical,37,High
+INC-077,Landslide,0.473,13239,0.937,0.467,22.8,0.525,59.56,Medical,50,High
+INC-078,Earthquake,0.485,23020,0.99,0.247,21.3,0.556,57.46,Food & Water,56,High
+INC-079,Landslide,0.327,10879,0.918,0.35,35.0,0.271,47.09,Rescue & Shelter,35,Medium
+INC-080,Cyclone,0.873,16515,0.959,0.495,42.9,0.106,70.39,Medical,55,High
+INC-081,Earthquake,0.54,22362,0.989,0.583,31.2,0.35,63.24,Medical,68,High
+INC-082,Earthquake,0.41,10233,0.912,0.817,37.5,0.219,58.83,Food & Water,32,Medium
+INC-083,Cyclone,0.604,7063,0.875,0.426,45.8,0.05,55.33,Medical,35,Medium
+INC-084,Cyclone,0.655,6414,0.866,0.56,21.6,0.55,67.3,Medical,36,High
+INC-085,Earthquake,0.663,20238,0.979,0.558,35.9,0.252,65.93,Rescue & Shelter,54,High
+INC-086,Earthquake,0.226,19076,0.973,0.523,39.3,0.181,46.56,Medical,50,Medium
+INC-087,Flood,0.148,17512,0.965,0.585,7.8,0.838,54.32,Rescue & Shelter,52,High
+INC-088,Landslide,0.756,15510,0.953,0.562,40.0,0.167,67.82,Rescue & Shelter,47,High
+INC-089,Cyclone,0.496,643,0.639,0.376,15.6,0.675,53.44,Medical,9,High
+INC-090,Flood,0.493,10648,0.916,0.204,38.6,0.196,49.64,Food & Water,46,Medium
+INC-091,Flood,0.614,7050,0.875,0.695,2.2,0.954,74.65,Food & Water,35,Critical
+INC-092,Flood,0.672,20587,0.981,0.36,12.7,0.735,69.63,Food & Water,61,High
+INC-093,Fire,0.966,16234,0.957,0.662,39.6,0.175,78.45,Rescue & Shelter,54,Critical
+INC-094,Flood,0.398,24760,0.99,0.893,31.7,0.34,63.64,Food & Water,74,High
+INC-095,Cyclone,0.149,13286,0.938,0.253,36.5,0.24,38.07,Food & Water,41,Low
+INC-096,Earthquake,0.835,14052,0.943,0.31,43.0,0.104,64.74,Food & Water,39,High
+INC-097,Landslide,0.781,8534,0.894,0.868,5.2,0.892,84.32,Rescue & Shelter,26,Critical
+INC-098,Flood,0.648,10597,0.915,0.25,10.3,0.785,65.6,Food & Water,47,High
+INC-099,Flood,0.817,5019,0.841,0.393,2.6,0.946,75.74,Rescue & Shelter,17,Critical
+INC-100,Landslide,0.722,8132,0.889,0.775,19.4,0.596,75.56,Rescue & Shelter,25,Critical
+INC-101,Earthquake,0.421,14456,0.946,0.353,44.8,0.067,48.54,Medical,52,Medium
+INC-102,Earthquake,0.697,8265,0.891,0.351,8.4,0.825,69.53,Food & Water,30,High
+INC-103,Flood,0.464,24267,0.99,0.354,19.1,0.602,59.43,Rescue & Shelter,77,High
+INC-104,Flood,0.347,14495,0.946,0.938,0.8,0.983,71.06,Rescue & Shelter,43,High
+INC-105,Landslide,0.765,10896,0.918,0.05,41.1,0.144,56.69,Medical,47,Medium
+INC-106,Landslide,0.072,14877,0.949,0.05,20.3,0.577,36.27,Medical,53,Low
+INC-107,Fire,0.317,23503,0.99,0.279,18.4,0.617,52.25,Rescue & Shelter,59,Medium
+INC-108,Earthquake,0.603,1050,0.687,0.064,38.9,0.19,45.42,Rescue & Shelter,8,Medium
+INC-109,Cyclone,0.911,9142,0.901,0.131,34.0,0.292,65.96,Food & Water,35,High
+INC-110,Flood,0.559,22579,0.99,0.651,19.4,0.596,69.07,Rescue & Shelter,56,High
+INC-111,Landslide,0.6,5037,0.842,0.608,6.5,0.865,70.2,Rescue & Shelter,22,High
+INC-112,Cyclone,0.376,13664,0.94,0.786,4.8,0.9,67.78,Rescue & Shelter,50,High
+INC-113,Earthquake,0.507,21515,0.985,0.769,46.9,0.05,61.04,Rescue & Shelter,64,High
+INC-114,Flood,0.318,1275,0.706,0.5,29.8,0.379,46.04,Medical,26,Medium
+INC-115,Earthquake,0.219,21242,0.984,0.364,31.5,0.344,45.78,Medical,55,Medium
+INC-116,Flood,0.685,10897,0.918,0.26,21.2,0.558,63.92,Food & Water,38,High
+INC-117,Earthquake,0.714,18006,0.968,0.301,23.1,0.519,66.58,Medical,61,High
+INC-118,Cyclone,0.475,20564,0.981,0.427,46.1,0.05,52.8,Rescue & Shelter,59,Medium
+INC-119,Fire,0.809,14969,0.949,0.495,43.0,0.104,67.54,Rescue & Shelter,49,High
+INC-120,Landslide,0.374,2812,0.784,0.367,17.5,0.635,51.41,Medical,13,Medium
+INC-121,Flood,0.537,3768,0.813,0.467,21.8,0.546,59.36,Food & Water,18,High
+INC-122,Earthquake,0.496,6056,0.86,0.44,21.3,0.556,58.46,Food & Water,25,High
+INC-123,Flood,0.352,640,0.638,0.245,38.1,0.206,38.01,Rescue & Shelter,21,Medium
+INC-124,Flood,0.076,2074,0.754,0.347,38.2,0.204,31.9,Rescue & Shelter,29,Low
+INC-125,Landslide,0.435,20563,0.981,0.587,8.6,0.821,65.97,Medical,65,High
+INC-126,Landslide,0.59,1495,0.722,0.632,7.2,0.85,67.04,Medical,24,High
+INC-127,Flood,0.374,24650,0.99,0.417,40.2,0.162,50.5,Medical,73,Medium
+INC-128,Cyclone,0.05,157,0.5,0.592,18.1,0.623,35.69,Food & Water,8,Medium
+INC-129,Earthquake,0.271,3399,0.803,0.512,35.2,0.267,45.17,Food & Water,32,Medium
+INC-130,Earthquake,0.112,2489,0.772,0.582,13.5,0.719,46.21,Rescue & Shelter,13,Medium
+INC-131,Landslide,0.911,6432,0.866,0.448,44.1,0.081,68.26,Rescue & Shelter,23,High
+INC-132,Flood,0.819,21217,0.984,0.449,35.1,0.269,70.38,Food & Water,69,High
+INC-133,Cyclone,0.847,24670,0.99,0.305,37.9,0.21,67.87,Food & Water,75,High
+INC-134,Fire,0.798,6205,0.862,0.117,17.2,0.642,65.43,Rescue & Shelter,28,High
+INC-135,Landslide,0.39,12938,0.935,0.43,37.1,0.227,50.99,Medical,38,Medium
+INC-136,Cyclone,0.731,15178,0.951,0.487,41.6,0.133,64.74,Medical,46,High
+INC-137,Landslide,0.454,5621,0.853,0.434,12.2,0.746,59.36,Medical,25,High
+INC-138,Landslide,0.923,728,0.651,0.711,42.7,0.11,69.06,Rescue & Shelter,13,High
+INC-139,Cyclone,0.483,20659,0.981,0.411,3.9,0.919,65.86,Food & Water,52,High
+INC-140,Flood,0.326,1897,0.745,0.494,21.8,0.546,49.76,Food & Water,18,Medium
+INC-141,Flood,0.441,19998,0.978,0.326,36.8,0.233,52.09,Rescue & Shelter,64,Medium
+INC-142,Cyclone,0.524,5454,0.85,0.272,6.9,0.856,60.49,Rescue & Shelter,30,High
+INC-143,Cyclone,0.339,24902,0.99,0.36,22.9,0.523,53.36,Food & Water,61,High
+INC-144,Landslide,0.486,15511,0.953,0.498,46.2,0.05,53.96,Medical,42,Medium
+INC-145,Flood,0.161,13491,0.939,0.434,8.4,0.825,50.99,Rescue & Shelter,38,Medium
+INC-146,Cyclone,0.45,8189,0.89,0.096,28.2,0.412,48.33,Food & Water,42,Medium
+INC-147,Cyclone,0.348,9509,0.905,0.189,47.3,0.05,41.06,Rescue & Shelter,37,Medium
+INC-148,Flood,0.221,19971,0.978,0.295,16.2,0.663,49.12,Medical,52,Medium
+INC-149,Fire,0.256,4462,0.83,0.549,3.6,0.925,55.83,Medical,33,High
+INC-150,Flood,0.894,14564,0.947,0.146,1.0,0.979,77.04,Medical,55,Critical
+INC-151,Cyclone,0.679,4952,0.84,0.172,17.6,0.633,61.13,Rescue & Shelter,30,High
+INC-152,Earthquake,0.876,1196,0.7,0.59,5.4,0.887,77.62,Medical,20,Critical
+INC-153,Flood,0.809,2125,0.757,0.144,1.3,0.973,68.76,Food & Water,20,High
+INC-154,Flood,0.475,23800,0.99,0.398,35.6,0.258,55.59,Rescue & Shelter,72,Medium
+INC-155,Fire,0.875,3304,0.8,0.893,45.3,0.056,73.72,Rescue & Shelter,13,Critical
+INC-156,Fire,0.66,5420,0.849,0.265,32.5,0.323,57.79,Medical,18,Medium
+INC-157,Earthquake,0.88,18295,0.969,0.502,6.0,0.875,82.6,Medical,59,Critical
+INC-158,Flood,0.397,12257,0.93,0.328,13.8,0.712,56.37,Rescue & Shelter,44,High
+INC-159,Earthquake,0.614,8428,0.893,0.498,28.7,0.402,62.89,Medical,36,High
+INC-160,Earthquake,0.303,12902,0.935,0.499,37.9,0.21,48.64,Rescue & Shelter,52,Medium
+INC-161,Landslide,0.365,19853,0.977,0.832,15.9,0.669,65.68,Rescue & Shelter,52,High
+INC-162,Earthquake,0.496,24452,0.99,0.268,46.6,0.05,50.71,Food & Water,69,Medium
+INC-163,Fire,0.893,8263,0.891,0.577,19.1,0.602,78.56,Rescue & Shelter,37,Critical
+INC-164,Flood,0.204,17016,0.962,0.911,27.7,0.423,56.78,Food & Water,61,High
+INC-165,Earthquake,0.461,16977,0.962,0.577,34.2,0.287,58.33,Food & Water,56,High
+INC-166,Earthquake,0.636,24820,0.99,0.547,2.4,0.95,75.36,Food & Water,64,High
+INC-167,Flood,0.545,24506,0.99,0.233,36.4,0.242,54.84,Medical,66,High
+INC-168,Cyclone,0.356,23216,0.99,0.448,38.8,0.192,50.83,Food & Water,75,Medium
+INC-169,Flood,0.944,3378,0.802,0.228,5.1,0.894,75.79,Food & Water,32,Critical
+INC-170,Flood,0.589,10383,0.913,0.446,16.1,0.665,65.26,Food & Water,36,High
+INC-171,Flood,0.221,13802,0.941,0.324,46.5,0.05,39.6,Medical,39,Medium
+INC-172,Cyclone,0.458,3595,0.809,0.341,3.3,0.931,59.33,Food & Water,29,High
+INC-173,Flood,0.422,10025,0.91,0.456,34.6,0.279,52.93,Rescue & Shelter,36,Medium
+INC-174,Flood,0.624,3949,0.818,0.488,20.3,0.577,63.8,Medical,31,High
+INC-175,Flood,0.503,2608,0.777,0.712,42.1,0.123,55.62,Medical,28,High
+INC-176,Earthquake,0.788,8038,0.888,0.849,30.3,0.369,76.24,Rescue & Shelter,29,Critical
+INC-177,Cyclone,0.388,7519,0.881,0.288,33.7,0.298,47.79,Rescue & Shelter,38,Medium
+INC-178,Flood,0.353,11486,0.923,0.325,36.3,0.244,47.34,Medical,48,Medium
+INC-179,Flood,0.246,12234,0.929,0.112,4.9,0.898,48.78,Medical,46,Medium
+INC-180,Flood,0.641,19117,0.974,0.737,2.6,0.946,78.93,Rescue & Shelter,61,Critical
+INC-181,Landslide,0.948,2355,0.767,0.361,47.8,0.05,65.08,Rescue & Shelter,17,High
+INC-182,Flood,0.502,9647,0.906,0.441,13.0,0.729,62.47,Food & Water,30,High
+INC-183,Flood,0.241,7848,0.886,0.46,18.1,0.623,50.33,Rescue & Shelter,35,Medium
+INC-184,Flood,0.769,1775,0.739,0.757,1.6,0.967,78.86,Medical,26,Critical
+INC-185,Flood,0.546,749,0.654,0.55,23.2,0.517,56.93,Medical,9,High
+INC-186,Cyclone,0.187,16647,0.96,0.368,17.8,0.629,48.26,Medical,59,Medium
+INC-187,Cyclone,0.737,10945,0.918,0.45,2.6,0.946,75.63,Food & Water,31,Critical
+INC-188,Cyclone,0.53,1842,0.743,0.396,26.9,0.44,54.28,Food & Water,24,Medium
+INC-189,Fire,0.94,18668,0.971,0.433,20.3,0.577,79.18,Medical,64,Critical
+INC-190,Flood,0.834,12203,0.929,0.263,43.3,0.098,63.32,Food & Water,33,High
+INC-191,Cyclone,0.59,21987,0.987,0.486,32.1,0.331,62.97,Rescue & Shelter,67,High
+INC-192,Landslide,0.589,18915,0.972,0.26,28.3,0.41,59.24,Medical,61,High
+INC-193,Cyclone,0.297,19453,0.975,0.937,4.8,0.9,68.49,Food & Water,51,High
+INC-194,Fire,0.814,5582,0.852,0.895,18.0,0.625,81.12,Rescue & Shelter,19,Critical
+INC-195,Flood,0.832,975,0.68,0.682,29.4,0.388,69.72,Rescue & Shelter,10,High
+INC-196,Flood,0.402,10083,0.91,0.256,32.9,0.315,48.7,Medical,43,Medium
+INC-197,Flood,0.628,19526,0.976,0.914,11.6,0.758,79.17,Medical,55,Critical
+INC-198,Flood,0.478,3688,0.811,0.672,43.9,0.085,54.11,Rescue & Shelter,29,Medium
+INC-199,Cyclone,0.077,930,0.675,0.297,24.7,0.485,33.19,Medical,7,Low
+INC-200,Earthquake,0.671,10952,0.919,0.113,45.6,0.05,52.79,Medical,42,Medium
+INC-201,Flood,0.484,15399,0.952,0.57,2.5,0.948,68.79,Rescue & Shelter,48,High
+INC-202,Landslide,0.548,16392,0.958,0.611,6.3,0.869,71.14,Rescue & Shelter,41,High
+INC-203,Fire,0.787,21682,0.986,0.281,42.9,0.106,63.35,Medical,70,High
+INC-204,Flood,0.261,3154,0.796,0.618,36.3,0.244,46.36,Food & Water,14,Medium
+INC-205,Cyclone,0.542,23033,0.99,0.105,9.9,0.794,60.43,Medical,67,High
+INC-206,Landslide,0.282,20585,0.981,0.222,14.2,0.704,50.79,Medical,52,Medium
+INC-207,Earthquake,0.491,6076,0.86,0.827,36.6,0.237,61.24,Medical,24,High
+INC-208,Flood,0.486,21580,0.985,0.238,35.9,0.252,52.6,Rescue & Shelter,71,Medium
+INC-209,Earthquake,0.211,17256,0.963,0.686,43.0,0.104,47.8,Medical,57,Medium
+INC-210,Earthquake,0.728,14391,0.945,0.213,35.9,0.252,60.79,Medical,53,High
+INC-211,Fire,0.596,9035,0.9,0.291,18.6,0.613,61.32,Medical,29,High
+INC-212,Landslide,0.7,24674,0.99,0.49,39.1,0.185,65.31,Rescue & Shelter,69,High
+INC-213,Landslide,0.712,1886,0.745,0.189,47.6,0.05,51.63,Rescue & Shelter,17,Medium
+INC-214,Cyclone,0.736,13934,0.942,0.171,42.9,0.106,58.0,Medical,41,High
+INC-215,Cyclone,0.659,1474,0.721,0.931,8.8,0.817,75.26,Rescue & Shelter,25,Critical
+INC-216,Fire,0.64,9046,0.9,0.866,42.4,0.117,67.17,Rescue & Shelter,42,High
+INC-217,Cyclone,0.541,15350,0.952,0.131,32.6,0.321,52.88,Food & Water,55,Medium
+INC-218,Flood,0.384,24775,0.99,0.23,6.9,0.856,57.54,Rescue & Shelter,62,High
+INC-219,Cyclone,0.69,17851,0.967,0.117,35.6,0.258,57.96,Rescue & Shelter,61,Medium
+INC-220,Cyclone,0.718,21172,0.984,0.887,6.2,0.871,84.1,Rescue & Shelter,58,Critical
+INC-221,Fire,0.717,5236,0.846,0.843,28.8,0.4,72.67,Rescue & Shelter,19,High
+INC-222,Flood,0.77,23086,0.99,0.467,35.5,0.26,68.81,Rescue & Shelter,65,High
+INC-223,Earthquake,0.72,12382,0.931,0.859,21.3,0.556,77.58,Rescue & Shelter,48,Critical
+INC-224,Cyclone,0.676,5275,0.846,0.548,36.5,0.24,62.74,Rescue & Shelter,30,High
+INC-225,Earthquake,0.685,13112,0.936,0.289,44.7,0.069,57.62,Rescue & Shelter,49,High
+INC-226,Earthquake,0.687,15555,0.953,0.502,8.2,0.829,73.8,Rescue & Shelter,50,High
+INC-227,Earthquake,0.611,9978,0.909,0.228,29.5,0.385,57.51,Rescue & Shelter,41,High
+INC-228,Landslide,0.597,2256,0.763,0.382,31.3,0.348,55.79,Medical,11,High
+INC-229,Landslide,0.515,3852,0.815,0.416,2.1,0.956,63.64,Medical,29,High
+INC-230,Flood,0.729,24984,0.99,0.209,28.7,0.402,64.1,Rescue & Shelter,72,High
+INC-231,Landslide,0.747,22861,0.99,0.758,8.5,0.823,82.14,Rescue & Shelter,70,Critical
+INC-232,Earthquake,0.65,10486,0.914,0.638,16.5,0.656,71.46,Medical,28,High
+INC-233,Flood,0.542,18593,0.971,0.356,27.8,0.421,59.38,Medical,51,High
+INC-234,Cyclone,0.532,11754,0.925,0.298,29.6,0.383,56.13,Medical,32,High
+INC-235,Cyclone,0.643,23292,0.99,0.317,26.6,0.446,63.48,Food & Water,57,High
+INC-236,Cyclone,0.216,11848,0.926,0.717,37.3,0.223,49.49,Rescue & Shelter,33,Medium
+INC-237,Flood,0.559,11248,0.921,0.365,16.0,0.667,62.66,Rescue & Shelter,37,High
+INC-238,Earthquake,0.304,18571,0.971,0.756,3.6,0.925,65.4,Medical,50,High
+INC-239,Landslide,0.4,14444,0.946,0.444,36.1,0.248,52.24,Medical,40,Medium
+INC-240,Cyclone,0.426,11551,0.924,0.711,29.8,0.379,60.02,Medical,35,High
+INC-241,Flood,0.483,8022,0.888,0.631,21.8,0.546,62.33,Medical,33,High
+INC-242,Fire,0.818,24102,0.99,0.114,5.9,0.877,72.91,Medical,74,High
+INC-243,Fire,0.785,19997,0.978,0.816,12.7,0.735,83.19,Rescue & Shelter,67,Critical
+INC-244,Flood,0.378,23832,0.99,0.123,14.8,0.692,52.71,Medical,72,Medium
+INC-245,Cyclone,0.846,20289,0.979,0.315,22.1,0.54,72.7,Food & Water,63,Critical
+INC-246,Cyclone,0.751,4865,0.838,0.434,36.6,0.237,63.23,Rescue & Shelter,17,High
+INC-247,Fire,0.449,1808,0.741,0.874,41.3,0.14,56.07,Medical,15,Medium
+INC-248,Cyclone,0.354,70,0.421,0.605,47.2,0.05,37.52,Medical,7,Low
+INC-249,Cyclone,0.563,13541,0.939,0.348,47.3,0.05,53.73,Food & Water,41,Medium
+INC-250,Fire,0.682,1052,0.687,0.657,4.3,0.91,71.27,Medical,24,Critical
+INC-251,Flood,0.677,12189,0.929,0.418,7.8,0.838,71.21,Rescue & Shelter,42,High
+INC-252,Landslide,0.279,19049,0.973,0.584,17.2,0.642,56.79,Medical,62,High
+INC-253,Cyclone,0.659,20456,0.98,0.27,33.5,0.302,60.79,Food & Water,65,High
+INC-254,Cyclone,0.715,20205,0.979,0.941,6.8,0.858,84.76,Food & Water,55,Critical
+INC-255,Earthquake,0.591,19677,0.976,0.157,42.3,0.119,52.99,Rescue & Shelter,51,Medium
+INC-256,Cyclone,0.49,24285,0.99,0.123,4.3,0.91,60.45,Food & Water,60,High
+INC-257,Earthquake,0.405,8647,0.895,0.72,34.2,0.287,57.3,Food & Water,35,High
+INC-258,Earthquake,0.393,20504,0.98,0.394,30.8,0.358,53.49,Rescue & Shelter,59,Medium
+INC-259,Flood,0.883,13661,0.94,0.626,23.3,0.515,79.08,Medical,37,Critical
+INC-260,Earthquake,0.784,23565,0.99,0.078,44.8,0.067,58.69,Medical,67,High
+INC-261,Cyclone,0.842,2467,0.771,0.437,38.6,0.196,64.62,Food & Water,14,High
+INC-262,Earthquake,0.901,21179,0.984,0.525,17.2,0.642,80.75,Medical,69,Critical
+INC-263,Flood,0.68,4837,0.838,0.628,37.3,0.223,64.04,Food & Water,33,High
+INC-264,Flood,0.818,870,0.668,0.278,15.6,0.675,65.12,Food & Water,18,High
+INC-265,Cyclone,0.85,9983,0.909,0.484,8.3,0.827,78.84,Food & Water,41,Critical
+INC-266,Flood,0.46,10637,0.916,0.748,45.4,0.054,57.06,Food & Water,34,High
+INC-267,Flood,0.721,21586,0.986,0.662,3.8,0.921,80.51,Rescue & Shelter,61,Critical
+INC-268,Landslide,0.591,13109,0.936,0.541,24.8,0.483,65.14,Rescue & Shelter,39,High
+INC-269,Flood,0.125,7119,0.876,0.151,25.6,0.467,36.93,Rescue & Shelter,38,Low
+INC-270,Landslide,0.72,21967,0.987,0.555,0.8,0.983,79.32,Rescue & Shelter,59,Critical
+INC-271,Flood,0.605,566,0.626,0.801,27.1,0.435,62.4,Rescue & Shelter,6,High
+INC-272,Landslide,0.531,925,0.675,0.66,14.2,0.704,61.87,Rescue & Shelter,22,High
+INC-273,Cyclone,0.815,12606,0.932,0.742,39.8,0.171,73.32,Rescue & Shelter,36,High
+INC-274,Cyclone,0.737,23306,0.99,0.662,10.4,0.783,79.21,Medical,74,Critical
+INC-275,Cyclone,0.771,8533,0.894,0.439,31.1,0.352,67.26,Rescue & Shelter,24,High
+INC-276,Earthquake,0.499,14199,0.944,0.392,36.4,0.242,55.02,Food & Water,40,Medium
+INC-277,Cyclone,0.264,14913,0.949,0.314,40.3,0.16,42.98,Rescue & Shelter,47,Medium
+INC-278,Flood,0.071,1265,0.705,0.664,42.7,0.11,35.41,Medical,25,Low
+INC-279,Flood,0.197,4074,0.821,0.06,25.2,0.475,36.73,Food & Water,14,Medium
+INC-280,Earthquake,0.67,19987,0.978,0.334,39.1,0.185,60.71,Rescue & Shelter,58,High
+INC-281,Fire,0.62,22231,0.988,0.224,35.9,0.252,57.78,Medical,54,High
+INC-282,Fire,0.371,19155,0.974,0.536,38.7,0.194,52.83,Medical,64,Medium
+INC-283,Flood,0.343,17047,0.962,0.353,0.7,0.985,59.63,Food & Water,47,High
+INC-284,Flood,0.912,6199,0.862,0.485,8.1,0.831,80.2,Food & Water,38,Critical
+INC-285,Cyclone,0.638,8564,0.894,0.492,5.6,0.883,70.95,Rescue & Shelter,34,High
+INC-286,Earthquake,0.232,14991,0.949,0.666,39.3,0.181,49.06,Medical,39,Medium
+INC-287,Fire,0.13,19080,0.973,0.144,4.4,0.908,46.05,Medical,64,Medium
+INC-288,Landslide,0.35,10455,0.914,0.463,6.6,0.863,59.03,Rescue & Shelter,39,High
+INC-289,Earthquake,0.486,19614,0.976,0.616,35.5,0.26,60.07,Food & Water,68,High
+INC-290,Earthquake,0.509,10671,0.916,0.386,36.2,0.246,54.64,Rescue & Shelter,34,Medium
+INC-291,Flood,0.414,10570,0.915,0.61,32.3,0.327,56.54,Medical,45,Medium
+INC-292,Fire,0.508,18368,0.97,0.555,23.1,0.519,63.43,Rescue & Shelter,56,High
+INC-293,Fire,0.434,15221,0.951,0.814,27.7,0.423,63.77,Medical,57,High
+INC-294,Landslide,0.49,4223,0.824,0.538,4.8,0.9,64.46,Rescue & Shelter,19,High
+INC-295,Landslide,0.54,18948,0.973,0.824,13.7,0.715,73.11,Rescue & Shelter,51,Critical
+INC-296,Landslide,0.462,4168,0.823,0.451,30.5,0.365,53.56,Rescue & Shelter,33,Medium
+INC-297,Cyclone,0.076,15477,0.953,0.729,44.8,0.067,42.45,Food & Water,46,Medium
+INC-298,Landslide,0.458,13144,0.937,0.351,27.2,0.433,55.25,Medical,46,Medium
+INC-299,Fire,0.624,1964,0.749,0.528,30.4,0.367,59.73,Medical,14,High
+INC-300,Cyclone,0.467,19964,0.978,0.666,40.4,0.158,58.81,Rescue & Shelter,61,High
+INC-301,Cyclone,0.576,3280,0.799,0.232,20.2,0.579,56.35,Food & Water,17,Medium
+INC-302,Earthquake,0.814,7293,0.878,0.692,46.1,0.05,69.1,Medical,35,High
+INC-303,Cyclone,0.105,23449,0.99,0.316,21.3,0.556,43.61,Rescue & Shelter,65,Medium
+INC-304,Earthquake,0.416,2081,0.755,0.297,22.7,0.527,49.37,Food & Water,14,Medium
+INC-305,Flood,0.219,20411,0.98,0.601,46.8,0.05,46.02,Medical,61,Medium
+INC-306,Fire,0.717,24672,0.99,0.282,15.3,0.681,69.29,Rescue & Shelter,62,High
+INC-307,Flood,0.677,2664,0.779,0.398,39.4,0.179,57.21,Medical,11,High
+INC-308,Fire,0.582,11889,0.927,0.579,41.7,0.131,60.0,Medical,49,High
+INC-309,Flood,0.644,2425,0.77,0.454,24.1,0.498,61.57,Rescue & Shelter,18,High
+INC-310,Cyclone,0.913,8600,0.895,0.381,10.5,0.781,78.24,Medical,41,Critical
+INC-311,Flood,0.47,2840,0.785,0.493,6.7,0.86,61.21,Food & Water,30,High
+INC-312,Earthquake,0.337,6882,0.873,0.479,9.9,0.794,56.76,Medical,24,High
+INC-313,Flood,0.621,14914,0.949,0.785,11.0,0.771,75.82,Medical,39,High
+INC-314,Landslide,0.299,24761,0.99,0.474,16.6,0.654,55.99,Medical,74,Medium
+INC-315,Earthquake,0.796,1692,0.734,0.552,8.7,0.819,73.53,Medical,20,Critical
+INC-316,Cyclone,0.486,1122,0.694,0.294,43.4,0.096,44.12,Food & Water,25,Medium
+INC-317,Cyclone,0.48,4542,0.832,0.659,40.7,0.152,55.45,Rescue & Shelter,15,Medium
+INC-318,Earthquake,0.667,20547,0.981,0.454,45.6,0.05,61.04,Rescue & Shelter,61,High
+INC-319,Earthquake,0.639,3008,0.791,0.518,28.3,0.41,61.83,Medical,14,High
+INC-320,Flood,0.718,19739,0.977,0.302,19.8,0.587,67.99,Medical,60,High
+INC-321,Flood,0.331,2713,0.781,0.582,4.0,0.917,58.15,Food & Water,20,High
+INC-322,Fire,0.356,2568,0.775,0.309,14.5,0.698,50.25,Medical,22,Medium
+INC-323,Earthquake,0.469,14761,0.948,0.302,24.3,0.494,55.92,Food & Water,44,High
+INC-324,Cyclone,0.391,6733,0.87,0.55,7.7,0.84,60.99,Medical,29,High
+INC-325,Fire,0.56,3580,0.808,0.495,34.2,0.287,56.83,Rescue & Shelter,25,High
+INC-326,Cyclone,0.345,9792,0.907,0.447,12.4,0.742,56.58,Food & Water,35,Medium
+INC-327,Earthquake,0.582,16997,0.962,0.282,19.3,0.598,61.95,Medical,43,High
+INC-328,Flood,0.281,6259,0.863,0.388,26.9,0.44,47.17,Medical,38,Medium
+INC-329,Cyclone,0.461,8710,0.896,0.142,3.8,0.921,57.49,Rescue & Shelter,28,Medium
+INC-330,Fire,0.543,2065,0.754,0.716,10.2,0.787,66.69,Rescue & Shelter,12,High
+INC-331,Cyclone,0.652,13465,0.939,0.683,5.9,0.877,76.36,Rescue & Shelter,36,Critical
+INC-332,Cyclone,0.585,4678,0.835,0.512,42.0,0.125,56.37,Medical,18,High
+INC-333,Cyclone,0.64,9966,0.909,0.287,26.0,0.458,60.93,Medical,39,High
+INC-334,Fire,0.051,19586,0.976,0.057,16.7,0.652,37.36,Medical,52,Low
+INC-335,Cyclone,0.652,12578,0.932,0.609,39.3,0.181,64.28,Medical,47,High
+INC-336,Earthquake,0.679,12819,0.934,0.505,2.5,0.948,74.81,Food & Water,50,Critical
+INC-337,Flood,0.905,19549,0.976,0.611,47.7,0.05,73.56,Food & Water,51,Critical
+INC-338,Flood,0.502,2154,0.758,0.12,22.9,0.523,49.28,Food & Water,29,Medium
+INC-339,Earthquake,0.332,19316,0.975,0.385,39.4,0.179,48.03,Food & Water,56,Medium
+INC-340,Landslide,0.681,15510,0.953,0.788,26.7,0.444,73.48,Rescue & Shelter,53,Critical
+INC-341,Fire,0.552,21893,0.987,0.638,24.8,0.483,66.78,Medical,71,High
+INC-342,Flood,0.525,3229,0.798,0.475,9.2,0.808,62.59,Rescue & Shelter,25,High
+INC-343,Flood,0.756,17505,0.965,0.717,47.0,0.05,69.46,Medical,51,High
+INC-344,Cyclone,0.375,11909,0.927,0.659,34.9,0.273,55.43,Medical,48,High
+INC-345,Flood,0.687,2689,0.78,0.682,28.1,0.415,66.84,Rescue & Shelter,13,High
+INC-346,Cyclone,0.63,19019,0.973,0.535,36.0,0.25,63.96,Rescue & Shelter,52,High
+INC-347,Earthquake,0.383,18919,0.972,0.978,12.7,0.735,70.23,Rescue & Shelter,65,High
+INC-348,Flood,0.629,398,0.591,0.824,7.1,0.852,69.2,Food & Water,6,High
+INC-349,Earthquake,0.907,191,0.519,0.62,2.4,0.95,75.9,Medical,8,Critical
+INC-350,Landslide,0.132,21953,0.987,0.539,31.5,0.344,45.88,Rescue & Shelter,64,Medium
+INC-351,Earthquake,0.751,18265,0.969,0.171,7.7,0.84,70.27,Medical,53,High
+INC-352,Landslide,0.709,16480,0.959,0.706,11.8,0.754,77.77,Rescue & Shelter,61,Critical
+INC-353,Earthquake,0.781,15420,0.952,0.437,25.4,0.471,70.84,Rescue & Shelter,43,High
+INC-354,Flood,0.772,24903,0.99,0.226,29.9,0.377,65.81,Food & Water,62,High
+INC-355,Earthquake,0.408,18808,0.972,0.842,14.8,0.692,67.85,Medical,64,High
+INC-356,Fire,0.303,7498,0.881,0.568,32.9,0.315,50.25,Rescue & Shelter,33,Medium
+INC-357,Fire,0.582,2904,0.787,0.535,2.8,0.942,67.81,Medical,19,High
+INC-358,Earthquake,0.853,24741,0.99,0.471,0.6,0.988,83.09,Medical,65,Critical
+INC-359,Fire,0.408,16201,0.957,0.454,31.9,0.335,54.36,Rescue & Shelter,45,Medium
+INC-360,Cyclone,0.683,977,0.68,0.757,4.3,0.91,73.13,Rescue & Shelter,8,Critical
+INC-361,Cyclone,0.44,13574,0.94,0.423,11.7,0.756,60.91,Medical,54,High
+INC-362,Flood,0.661,18258,0.969,0.561,47.4,0.05,62.62,Medical,59,High
+INC-363,Earthquake,0.564,3864,0.816,0.764,14.1,0.706,68.83,Food & Water,23,High
+INC-364,Earthquake,0.404,13755,0.941,0.634,13.1,0.727,63.26,Rescue & Shelter,44,High
+INC-365,Earthquake,0.631,1697,0.734,0.813,23.0,0.521,67.68,Food & Water,15,High
+INC-366,Landslide,0.593,6859,0.872,0.271,20.3,0.577,59.6,Rescue & Shelter,37,High
+INC-367,Flood,0.795,10222,0.912,0.649,16.7,0.652,77.34,Medical,36,Critical
+INC-368,Flood,0.463,7696,0.884,0.429,35.5,0.26,53.09,Food & Water,31,Medium
+INC-369,Fire,0.457,9598,0.905,0.556,46.9,0.05,52.8,Rescue & Shelter,41,High
+INC-370,Earthquake,0.263,8590,0.895,0.353,29.6,0.383,45.71,Medical,35,Medium
+INC-371,Flood,0.772,10487,0.914,0.666,16.5,0.656,76.89,Medical,33,Critical
+INC-372,Cyclone,0.561,6519,0.867,0.919,30.8,0.358,67.9,Food & Water,23,High
+INC-373,Fire,0.571,14584,0.947,0.343,17.8,0.629,62.81,Rescue & Shelter,53,High
+INC-374,Cyclone,0.538,23106,0.99,0.635,21.3,0.556,67.31,Rescue & Shelter,69,High
+INC-375,Cyclone,0.756,16217,0.957,0.406,4.4,0.908,75.92,Food & Water,56,Critical
+INC-376,Earthquake,0.443,16404,0.958,0.524,15.5,0.677,62.3,Food & Water,44,High
+INC-377,Earthquake,0.837,10838,0.917,0.656,28.7,0.402,75.58,Rescue & Shelter,37,Critical
+INC-378,Cyclone,0.32,14496,0.946,0.452,26.7,0.444,52.15,Rescue & Shelter,42,Medium
+INC-379,Cyclone,0.688,24343,0.99,0.373,32.9,0.315,64.45,Rescue & Shelter,62,High
+INC-380,Fire,0.982,8338,0.892,0.419,19.3,0.598,78.92,Rescue & Shelter,26,Critical
+INC-381,Cyclone,0.202,1897,0.745,0.329,30.4,0.367,38.8,Medical,20,Medium
+INC-382,Cyclone,0.467,7003,0.874,0.601,30.7,0.36,57.94,Rescue & Shelter,25,High
+INC-383,Cyclone,0.275,14388,0.945,0.453,29.1,0.394,49.61,Medical,51,Medium
+INC-384,Fire,0.197,21503,0.985,0.647,33.4,0.304,50.04,Medical,57,Medium
+INC-385,Cyclone,0.334,22265,0.989,0.751,6.3,0.869,66.13,Food & Water,63,High
+INC-386,Flood,0.458,5456,0.85,0.458,19.9,0.585,57.52,Rescue & Shelter,22,High
+INC-387,Landslide,0.882,8055,0.888,0.346,12.4,0.742,75.53,Medical,35,Critical
+INC-388,Earthquake,0.696,3885,0.816,0.194,38.5,0.198,55.09,Medical,29,Medium
+INC-389,Cyclone,0.898,21952,0.987,0.444,17.6,0.633,78.97,Medical,58,Critical
+INC-390,Flood,0.578,4010,0.819,0.516,30.3,0.369,59.47,Food & Water,20,High
+INC-391,Landslide,0.084,19210,0.974,0.716,8.1,0.831,54.5,Medical,51,Medium
+INC-392,Cyclone,0.124,8353,0.892,0.497,11.1,0.769,48.72,Medical,33,Medium
+INC-393,Earthquake,0.716,15989,0.956,0.482,33.8,0.296,66.63,Rescue & Shelter,45,High
+INC-394,Cyclone,0.38,5911,0.858,0.272,44.2,0.079,43.27,Rescue & Shelter,35,Medium
+INC-395,Cyclone,0.357,18275,0.969,0.522,25.4,0.471,56.01,Rescue & Shelter,50,Medium
+INC-396,Landslide,0.149,4994,0.841,0.373,47.9,0.05,35.2,Medical,32,Medium
+INC-397,Flood,0.636,19296,0.974,0.692,29.1,0.394,69.56,Food & Water,59,High
+INC-398,Flood,0.588,4257,0.825,0.696,14.5,0.698,68.56,Food & Water,23,High
+INC-399,Cyclone,0.051,2690,0.78,0.701,3.0,0.938,49.61,Rescue & Shelter,12,Medium
+INC-400,Fire,0.517,10369,0.913,0.288,26.9,0.44,55.86,Rescue & Shelter,40,Medium
+INC-401,Fire,0.603,21939,0.987,0.688,24.7,0.485,69.85,Rescue & Shelter,60,High
+INC-402,Cyclone,0.655,4335,0.827,0.525,30.1,0.373,62.97,Food & Water,23,High
+INC-403,Cyclone,0.881,19529,0.976,0.207,23.2,0.517,71.5,Medical,58,High
+INC-404,Flood,0.608,1432,0.718,0.383,43.1,0.102,51.46,Medical,25,Medium
+INC-405,Flood,0.469,2587,0.776,0.765,14.8,0.692,63.84,Food & Water,20,High
+INC-406,Flood,0.79,23491,0.99,0.838,30.2,0.371,78.69,Rescue & Shelter,57,Critical
+INC-407,Flood,0.69,24293,0.99,0.388,3.1,0.935,74.13,Medical,65,High
+INC-408,Cyclone,0.436,615,0.634,0.678,21.5,0.552,55.15,Medical,21,High
+INC-409,Cyclone,0.679,9297,0.902,0.374,4.0,0.917,70.94,Food & Water,43,High
+INC-410,Landslide,0.832,6165,0.862,0.391,27.1,0.435,69.2,Rescue & Shelter,21,High
+INC-411,Earthquake,0.682,2335,0.766,0.302,34.3,0.285,56.76,Rescue & Shelter,24,High
+INC-412,Flood,0.662,4644,0.834,0.837,24.7,0.485,71.35,Medical,17,High
+INC-413,Fire,0.715,11144,0.92,0.579,9.7,0.798,75.15,Rescue & Shelter,36,Critical
+INC-414,Flood,0.593,14647,0.947,0.057,42.1,0.123,50.4,Rescue & Shelter,55,Medium
+INC-415,Earthquake,0.419,14193,0.944,0.919,10.0,0.792,70.63,Food & Water,40,Critical
+INC-416,Cyclone,0.635,19634,0.976,0.789,47.6,0.05,66.34,Food & Water,54,High
+INC-417,Flood,0.826,4137,0.822,0.394,13.9,0.71,72.14,Food & Water,33,High
+INC-418,Earthquake,0.528,6310,0.864,0.319,30.6,0.362,54.53,Medical,19,Medium
+INC-419,Flood,0.754,3705,0.811,0.631,17.5,0.635,72.62,Medical,19,Critical
+INC-420,Cyclone,0.595,17391,0.964,0.57,34.9,0.273,63.42,Food & Water,57,High
+INC-421,Flood,0.647,19495,0.975,0.715,39.4,0.179,67.24,Rescue & Shelter,48,High
+INC-422,Flood,0.254,1977,0.749,0.439,47.9,0.05,38.45,Medical,20,Medium
+INC-423,Cyclone,0.175,14679,0.947,0.526,11.8,0.754,52.53,Medical,51,Medium
+INC-424,Flood,0.792,2195,0.76,0.11,15.3,0.681,63.09,Medical,23,High
+INC-425,Flood,0.376,3071,0.793,0.702,39.4,0.179,51.57,Medical,14,Medium
+INC-426,Earthquake,0.163,19378,0.975,0.091,23.7,0.506,40.31,Rescue & Shelter,48,Medium
+INC-427,Landslide,0.749,3710,0.812,0.685,35.3,0.265,67.93,Medical,23,High
+INC-428,Flood,0.616,20758,0.982,0.912,39.8,0.171,69.99,Rescue & Shelter,61,High
+INC-429,Earthquake,0.244,23934,0.99,0.503,3.5,0.927,58.47,Food & Water,70,High
+INC-430,Flood,0.484,2811,0.784,0.888,3.5,0.927,70.63,Rescue & Shelter,15,High
+INC-431,Cyclone,0.468,16488,0.959,0.3,42.5,0.115,50.39,Medical,57,Medium
+INC-432,Flood,0.616,22019,0.987,0.508,46.3,0.05,60.26,Food & Water,54,High
+INC-433,Flood,0.267,8556,0.894,0.73,28.6,0.404,53.72,Rescue & Shelter,37,Medium
+INC-434,Earthquake,0.903,13452,0.939,0.127,12.4,0.742,73.27,Medical,48,High
+INC-435,Flood,0.436,11918,0.927,0.691,14.6,0.696,64.85,Rescue & Shelter,40,High
+INC-436,Flood,0.205,9266,0.902,0.195,32.4,0.325,39.5,Rescue & Shelter,31,Medium
+INC-437,Flood,0.706,21761,0.986,0.329,17.8,0.629,68.91,Food & Water,58,High
+INC-438,Landslide,0.795,4408,0.829,0.376,41.5,0.135,62.05,Rescue & Shelter,17,High
+INC-439,Landslide,0.394,13624,0.94,0.207,27.5,0.427,49.82,Rescue & Shelter,46,Medium
+INC-440,Cyclone,0.534,12263,0.93,0.435,27.8,0.421,59.6,Medical,42,High
+INC-441,Flood,0.387,1713,0.735,0.181,34.3,0.285,41.79,Food & Water,27,Medium
+INC-442,Cyclone,0.609,16310,0.958,0.467,29.7,0.381,63.36,Medical,53,High
+INC-443,Fire,0.484,18144,0.968,0.6,13.0,0.729,66.5,Medical,54,High
+INC-444,Cyclone,0.485,1250,0.704,0.211,42.5,0.115,42.93,Medical,19,Medium
+INC-445,Earthquake,0.781,4012,0.819,0.164,6.7,0.86,67.93,Rescue & Shelter,33,High
+INC-446,Flood,0.785,17416,0.964,0.168,43.4,0.096,60.31,Rescue & Shelter,55,High
+INC-447,Fire,0.612,18692,0.971,0.503,37.0,0.229,62.28,Rescue & Shelter,52,High
+INC-448,Flood,0.199,13663,0.94,0.699,5.1,0.894,58.84,Rescue & Shelter,50,Medium
+INC-449,Cyclone,0.904,15523,0.953,0.548,5.4,0.887,84.24,Rescue & Shelter,49,Critical
+INC-450,Landslide,0.289,20664,0.981,0.781,31.4,0.346,56.9,Rescue & Shelter,69,High
+INC-451,Flood,0.722,18763,0.972,0.632,18.6,0.613,74.99,Food & Water,47,High
+INC-452,Fire,0.41,16026,0.956,0.229,18.7,0.61,54.05,Medical,56,Medium
+INC-453,Flood,0.747,491,0.612,0.564,29.8,0.379,62.16,Food & Water,22,High
+INC-454,Fire,0.445,18669,0.971,0.616,4.7,0.902,67.94,Rescue & Shelter,65,High
+INC-455,Earthquake,0.579,24285,0.99,0.129,6.8,0.858,63.37,Food & Water,76,High
+INC-456,Cyclone,0.513,19309,0.974,0.543,24.7,0.485,63.01,Medical,62,High
+INC-457,Fire,0.652,16120,0.957,0.126,10.1,0.79,64.36,Rescue & Shelter,47,High
+INC-458,Cyclone,0.152,10280,0.912,0.315,38.1,0.206,38.27,Medical,33,Medium
+INC-459,Earthquake,0.691,22172,0.988,0.657,13.4,0.721,76.3,Medical,57,Critical
+INC-460,Landslide,0.415,11583,0.924,0.305,26.8,0.442,52.44,Rescue & Shelter,43,Medium
+INC-461,Flood,0.67,9291,0.902,0.05,14.2,0.704,60.9,Rescue & Shelter,35,High
+INC-462,Flood,0.105,3916,0.817,0.487,46.1,0.05,35.13,Medical,14,Low
+INC-463,Flood,0.407,21213,0.984,0.552,6.0,0.875,65.04,Medical,60,High
+INC-464,Flood,0.763,13252,0.937,0.7,14.4,0.7,78.44,Rescue & Shelter,53,Critical
+INC-465,Flood,0.552,16164,0.957,0.665,0.9,0.981,74.01,Rescue & Shelter,57,Critical
+INC-466,Cyclone,0.225,7593,0.882,0.588,12.3,0.744,53.95,Food & Water,33,Medium
+INC-467,Flood,0.85,15699,0.954,0.608,3.2,0.933,84.02,Medical,50,Critical
+INC-468,Cyclone,0.49,9240,0.902,0.447,32.2,0.329,56.02,Medical,26,Medium
+INC-469,Flood,0.082,1920,0.747,0.329,2.7,0.944,42.7,Rescue & Shelter,18,Medium
+INC-470,Landslide,0.704,24885,0.99,0.338,16.5,0.656,69.53,Medical,67,High
+INC-471,Flood,0.344,12082,0.928,0.203,28.1,0.415,47.22,Rescue & Shelter,33,Medium
+INC-472,Fire,0.407,21537,0.985,0.4,37.7,0.215,52.13,Medical,68,High
+INC-473,Cyclone,0.809,24769,0.99,0.196,42.9,0.106,62.63,Food & Water,72,High
+INC-474,Fire,0.46,21965,0.987,0.207,1.5,0.969,61.76,Medical,71,High
+INC-475,Landslide,0.547,19956,0.978,0.514,19.2,0.6,65.61,Rescue & Shelter,55,High
+INC-476,Cyclone,0.182,6690,0.87,0.539,38.9,0.19,42.63,Medical,32,Medium
+INC-477,Earthquake,0.23,7735,0.884,0.229,2.9,0.94,49.99,Medical,22,Medium
+INC-478,Fire,0.819,4615,0.833,0.212,4.5,0.906,71.41,Rescue & Shelter,31,High
+INC-479,Earthquake,0.576,1324,0.71,0.773,3.6,0.925,70.13,Rescue & Shelter,8,High
+INC-480,Flood,0.682,15976,0.956,0.192,18.0,0.625,64.4,Medical,42,High
+INC-481,Earthquake,0.47,11840,0.926,0.461,17.8,0.629,60.61,Medical,34,High
+INC-482,Flood,0.752,8575,0.894,0.05,13.0,0.729,64.36,Rescue & Shelter,28,High
+INC-483,Landslide,0.759,18845,0.972,0.897,37.2,0.225,75.98,Rescue & Shelter,61,Critical
+INC-484,Fire,0.865,22964,0.99,0.429,0.7,0.985,82.72,Medical,69,Critical
+INC-485,Cyclone,0.243,15994,0.956,0.722,19.1,0.602,57.09,Rescue & Shelter,56,Medium
+INC-486,Landslide,0.356,10667,0.916,0.468,9.9,0.794,58.43,Rescue & Shelter,43,High
+INC-487,Flood,0.164,21969,0.987,0.392,7.6,0.842,51.71,Food & Water,73,Medium
+INC-488,Cyclone,0.818,24744,0.99,0.795,36.1,0.248,77.08,Rescue & Shelter,71,Critical
+INC-489,Flood,0.463,13519,0.939,0.164,24.7,0.485,52.55,Medical,52,Medium
+INC-490,Earthquake,0.885,12164,0.929,0.744,20.5,0.573,82.08,Rescue & Shelter,48,Critical
+INC-491,Cyclone,0.632,3612,0.809,0.782,18.5,0.615,70.36,Food & Water,16,High
+INC-492,Earthquake,0.74,5157,0.844,0.874,7.1,0.852,80.95,Medical,30,Critical
+INC-493,Earthquake,0.887,4260,0.825,0.625,2.2,0.954,82.92,Rescue & Shelter,27,Critical
+INC-494,Cyclone,0.74,5293,0.847,0.503,46.5,0.05,61.57,Rescue & Shelter,34,High
+INC-495,Cyclone,0.478,2877,0.787,0.514,10.2,0.787,60.88,Medical,17,High
+INC-496,Flood,0.208,18077,0.968,0.259,33.4,0.304,42.27,Food & Water,55,Medium
+INC-497,Cyclone,0.982,18430,0.97,0.733,28.0,0.417,84.43,Medical,47,Critical
+INC-498,Earthquake,0.369,6283,0.864,0.054,43.5,0.094,38.83,Medical,28,Medium
+INC-499,Flood,0.776,18504,0.97,0.454,13.5,0.719,75.15,Rescue & Shelter,48,High
+INC-500,Earthquake,0.398,12723,0.933,0.245,26.8,0.442,50.79,Rescue & Shelter,52,Medium
+INC-501,Cyclone,0.621,6346,0.865,0.399,36.3,0.244,58.09,Food & Water,22,High
+INC-502,Flood,0.658,21941,0.987,0.492,36.6,0.237,64.4,Medical,57,High
+INC-503,Cyclone,0.178,2103,0.756,0.478,31.3,0.348,40.76,Rescue & Shelter,18,Medium
+INC-504,Fire,0.746,499,0.614,0.627,16.7,0.652,67.51,Rescue & Shelter,19,High
+INC-505,Fire,0.657,3283,0.8,0.392,44.0,0.083,55.37,Medical,24,High
+INC-506,Cyclone,0.485,9743,0.907,0.468,7.8,0.838,63.99,Rescue & Shelter,36,High
+INC-507,Cyclone,0.651,11016,0.919,0.777,24.7,0.485,71.84,Food & Water,47,Critical
+INC-508,Fire,0.626,5662,0.853,0.81,47.6,0.05,63.33,Rescue & Shelter,20,High
+INC-509,Flood,0.31,17384,0.964,0.232,42.7,0.11,42.78,Rescue & Shelter,44,Medium
+INC-510,Flood,0.873,16493,0.959,0.487,22.9,0.523,76.48,Food & Water,53,High
+INC-511,Landslide,0.246,5012,0.841,0.761,37.9,0.21,49.24,Rescue & Shelter,31,Medium
+INC-512,Fire,0.288,4525,0.831,0.589,2.6,0.946,58.29,Medical,21,High
+INC-513,Landslide,0.582,7319,0.879,0.854,8.7,0.819,74.61,Rescue & Shelter,39,Critical
+INC-514,Cyclone,0.342,14697,0.948,0.284,13.8,0.712,53.74,Rescue & Shelter,42,High
+INC-515,Fire,0.437,17508,0.965,0.518,6.1,0.873,65.05,Medical,55,High
+INC-516,Cyclone,0.654,10982,0.919,0.66,21.1,0.56,70.75,Medical,44,Critical
+INC-517,Landslide,0.687,6031,0.86,0.751,41.5,0.135,66.01,Rescue & Shelter,31,High
+INC-518,Cyclone,0.478,6391,0.865,0.319,13.4,0.721,57.95,Medical,33,High
+INC-519,Flood,0.55,12503,0.932,0.455,41.0,0.146,56.58,Rescue & Shelter,33,High
+INC-520,Fire,0.713,6710,0.87,0.375,33.7,0.298,62.25,Rescue & Shelter,21,High
+INC-521,Landslide,0.255,23163,0.99,0.568,10.3,0.785,58.08,Medical,70,Medium
+INC-522,Flood,0.464,15724,0.954,0.302,25.2,0.475,55.59,Food & Water,51,Medium
+INC-523,Landslide,0.855,8198,0.89,0.056,23.2,0.517,65.3,Rescue & Shelter,40,High
+INC-524,Earthquake,0.487,21126,0.983,0.423,22.2,0.538,60.61,Rescue & Shelter,69,High
+INC-525,Cyclone,0.395,20084,0.978,0.48,42.9,0.106,51.45,Medical,57,Medium
+INC-526,Flood,0.761,11433,0.923,0.878,22.3,0.535,79.11,Medical,33,Critical
+INC-527,Cyclone,0.141,22083,0.988,0.235,40.4,0.158,37.42,Food & Water,61,Low
+INC-528,Earthquake,0.493,11263,0.921,0.456,28.0,0.417,58.09,Medical,40,High
+INC-529,Fire,0.806,22917,0.99,0.162,3.4,0.929,74.17,Rescue & Shelter,75,High
+INC-530,Flood,0.673,2416,0.769,0.529,21.3,0.556,65.09,Medical,25,High
+INC-531,Landslide,0.457,14873,0.949,0.391,23.1,0.519,57.59,Medical,43,High
+INC-532,Earthquake,0.825,9828,0.908,0.584,34.8,0.275,71.51,Rescue & Shelter,34,High
+INC-533,Cyclone,0.631,16039,0.956,0.247,28.1,0.415,60.31,Medical,44,High
+INC-534,Fire,0.364,13910,0.942,0.367,37.2,0.225,48.84,Medical,55,Medium
+INC-535,Earthquake,0.725,2645,0.778,0.458,6.4,0.867,70.61,Rescue & Shelter,18,High
+INC-536,Landslide,0.151,16473,0.959,0.812,24.0,0.5,53.74,Rescue & Shelter,47,Medium
+INC-537,Landslide,0.341,8738,0.896,0.684,16.6,0.654,59.55,Medical,39,High
+INC-538,Flood,0.786,2040,0.753,0.768,16.1,0.665,75.57,Food & Water,12,Critical
+INC-539,Flood,0.493,7638,0.883,0.475,32.8,0.317,56.04,Medical,28,High
+INC-540,Earthquake,0.417,10975,0.919,0.422,19.4,0.596,57.02,Food & Water,47,Medium
+INC-541,Landslide,0.86,6965,0.874,0.87,6.4,0.867,86.65,Medical,31,Critical
+INC-542,Cyclone,0.19,395,0.591,0.132,38.9,0.19,27.86,Rescue & Shelter,13,Low
+INC-543,Fire,0.516,20306,0.979,0.623,36.2,0.246,61.27,Rescue & Shelter,61,High
+INC-544,Cyclone,0.381,10532,0.915,0.176,27.8,0.421,47.92,Medical,40,Medium
+INC-545,Cyclone,0.207,6589,0.868,0.064,37.3,0.223,34.63,Medical,38,Low
+INC-546,Cyclone,0.275,17871,0.967,0.251,26.6,0.446,46.87,Food & Water,63,Medium
+INC-547,Earthquake,0.481,23297,0.99,0.551,17.7,0.631,64.48,Medical,73,High
+INC-548,Cyclone,0.388,23782,0.99,0.528,36.9,0.231,54.27,Medical,70,Medium
+INC-549,Cyclone,0.677,1836,0.742,0.553,35.4,0.263,60.62,Food & Water,26,High
+INC-550,Fire,0.219,21603,0.986,0.237,4.0,0.917,51.89,Rescue & Shelter,53,Medium
+INC-551,Cyclone,0.382,13110,0.936,0.242,25.3,0.473,50.6,Food & Water,35,Medium
+INC-552,Cyclone,0.667,6313,0.864,0.78,35.6,0.258,67.73,Food & Water,37,High
+INC-553,Cyclone,0.307,24546,0.99,0.489,47.0,0.05,47.55,Medical,70,Medium
+INC-554,Earthquake,0.865,9260,0.902,0.649,13.5,0.719,80.91,Medical,33,Critical
+INC-555,Fire,0.634,2357,0.767,0.362,22.4,0.533,59.76,Rescue & Shelter,19,High
+INC-556,Flood,0.563,24836,0.99,0.254,13.4,0.721,63.16,Rescue & Shelter,66,High
+INC-557,Earthquake,0.228,931,0.675,0.483,16.6,0.654,45.49,Rescue & Shelter,23,Medium
+INC-558,Flood,0.446,14318,0.945,0.58,32.8,0.317,57.83,Rescue & Shelter,53,High
+INC-559,Landslide,0.906,19101,0.973,0.235,47.9,0.05,66.02,Rescue & Shelter,63,High
+INC-560,Fire,0.712,11498,0.923,0.548,11.6,0.758,73.88,Rescue & Shelter,34,Critical
+INC-561,Earthquake,0.519,14098,0.943,0.434,27.0,0.438,59.58,Food & Water,36,High
+INC-562,Cyclone,0.721,24981,0.99,0.178,44.8,0.067,58.13,Rescue & Shelter,75,Medium
+INC-563,Flood,0.58,4133,0.822,0.397,46.7,0.05,52.45,Rescue & Shelter,25,Medium
+INC-564,Flood,0.751,8161,0.889,0.717,31.8,0.338,71.68,Medical,28,High
+INC-565,Cyclone,0.85,10114,0.911,0.547,47.2,0.05,68.48,Medical,46,High
+INC-566,Cyclone,0.35,10088,0.91,0.647,3.7,0.923,63.56,Medical,41,High
+INC-567,Flood,0.401,19843,0.977,0.526,9.6,0.8,62.98,Food & Water,68,High
+INC-568,Flood,0.302,7609,0.883,0.544,27.5,0.427,51.44,Medical,36,Medium
+INC-569,Fire,0.689,21182,0.984,0.626,29.5,0.385,70.47,Rescue & Shelter,64,High
+INC-570,Earthquake,0.41,1269,0.706,0.637,3.1,0.935,60.83,Rescue & Shelter,20,High
+INC-571,Landslide,0.265,22482,0.99,0.227,29.6,0.383,45.65,Rescue & Shelter,58,Medium
+INC-572,Flood,0.417,17980,0.967,0.756,18.0,0.625,65.36,Food & Water,61,High
+INC-573,Flood,0.633,15492,0.953,0.442,23.2,0.517,65.72,Rescue & Shelter,55,High
+INC-574,Flood,0.396,11338,0.922,0.131,8.7,0.819,53.8,Food & Water,49,High
+INC-575,Earthquake,0.51,24193,0.99,0.572,13.6,0.717,67.36,Food & Water,70,High
+INC-576,Landslide,0.74,5328,0.847,0.514,26.5,0.448,67.8,Medical,34,High
+INC-577,Flood,0.866,14093,0.943,0.551,27.8,0.421,75.57,Food & Water,53,Critical
+INC-578,Cyclone,0.479,9638,0.906,0.417,4.8,0.9,63.64,Medical,41,High
+INC-579,Landslide,0.517,1820,0.741,0.564,20.7,0.569,59.03,Medical,19,High
+INC-580,Earthquake,0.239,8939,0.898,0.383,12.9,0.731,50.64,Rescue & Shelter,29,Medium
+INC-581,Fire,0.221,15112,0.95,0.507,25.0,0.479,49.92,Rescue & Shelter,55,Medium
+INC-582,Landslide,0.462,391,0.59,0.761,40.2,0.162,50.85,Rescue & Shelter,23,Medium
+INC-583,Earthquake,0.675,17500,0.965,0.505,29.0,0.396,67.14,Medical,62,High
+INC-584,Cyclone,0.316,20821,0.982,0.522,42.3,0.119,49.42,Medical,65,Medium
+INC-585,Flood,0.72,14923,0.949,0.501,29.2,0.392,68.42,Medical,43,High
+INC-586,Fire,0.463,13485,0.939,0.734,0.7,0.985,71.44,Medical,38,High
+INC-587,Fire,0.587,20399,0.98,0.608,20.7,0.569,68.64,Medical,60,High
+INC-588,Landslide,0.532,12597,0.932,0.533,45.5,0.052,56.04,Rescue & Shelter,50,Medium
+INC-589,Fire,0.728,1922,0.747,0.386,35.4,0.263,59.44,Rescue & Shelter,22,High
+INC-590,Cyclone,0.615,21214,0.984,0.251,32.4,0.325,59.09,Rescue & Shelter,52,High
+INC-591,Flood,0.825,3168,0.796,0.581,5.8,0.879,77.72,Food & Water,16,Critical
+INC-592,Flood,0.65,9812,0.908,0.691,31.3,0.348,67.72,Medical,38,High
+INC-593,Earthquake,0.263,7946,0.887,0.209,44.2,0.079,38.06,Food & Water,33,Medium
+INC-594,Fire,0.716,8072,0.888,0.207,30.6,0.362,60.42,Medical,42,High
+INC-595,Cyclone,0.874,23140,0.99,0.386,12.8,0.733,78.4,Medical,67,High
+INC-596,Fire,0.344,4054,0.82,0.574,29.8,0.379,51.43,Rescue & Shelter,19,Medium
+INC-597,Cyclone,0.482,10867,0.918,0.234,43.1,0.102,48.45,Medical,30,Medium
+INC-598,Cyclone,0.298,18568,0.971,0.569,35.7,0.256,51.41,Medical,48,Medium
+INC-599,Earthquake,0.771,9550,0.905,0.413,6.0,0.875,74.88,Food & Water,39,Critical
+INC-600,Landslide,0.709,12448,0.931,0.796,3.5,0.927,81.47,Medical,39,Critical

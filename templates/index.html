@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IEEE Benchmark — Gradient Boosted Disaster Relief Priority & Matching</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <style>
+    body { background-color: #090d16; color: #e2e8f0; font-family: 'Inter', system-ui, sans-serif; }
+    .glass { background: rgba(17, 24, 39, 0.82); border: 1px solid rgba(51, 65, 85, 0.65); }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+  <header class="glass border-b border-slate-800 px-6 py-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <span class="px-2.5 py-0.5 rounded bg-blue-600/20 text-blue-400 border border-blue-500/30 text-xs font-bold">IEEE EXPERIMENTAL BENCHMARK</span>
+          <h1 class="text-lg font-bold text-white">Smart Disaster Relief Coordination & ML Priority Matching</h1>
+        </div>
+        <p class="text-xs text-slate-400 mt-1">Model: Gradient Boosted Decision Trees (GBDT) + Priority-Ordered Greedy Resource Matching | 70/30 Stratified Split & 5-Fold CV</p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <label class="px-3 py-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer">
+          📂 Upload Custom CSV
+          <input type="file" accept=".csv" class="hidden" onchange="uploadCSV(event)" />
+        </label>
+        <button onclick="regenerateDataset(600)" class="px-3 py-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700">
+          ↻ Reset 600-Row Benchmark
+        </button>
+        <button onclick="copyLatex()" class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white">
+          📋 Copy IEEE LaTeX Table
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 py-6 space-y-6">
+    <!-- Dataset & Depot Capacity Controls -->
+    <section class="glass rounded-xl p-4 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-6 text-xs">
+        <div><span class="text-slate-400">Dataset File:</span> <span class="font-mono text-emerald-400">disaster_relief_dataset.csv</span></div>
+        <div><span class="text-slate-400">Total Records:</span> <b id="dsTotal" class="text-white">--</b></div>
+        <div><span class="text-slate-400">Train / Test Split:</span> <b id="dsSplit" class="text-blue-400">-- / --</b></div>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 text-xs">
+        <span class="text-slate-400 font-medium">Depot Stock Capacity:</span>
+        <label class="flex items-center gap-1.5">Medical <input id="capMed" type="number" value="1200" class="w-16 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-white" /></label>
+        <label class="flex items-center gap-1.5">Food/Water <input id="capFood" type="number" value="1800" class="w-16 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-white" /></label>
+        <label class="flex items-center gap-1.5">Rescue <input id="capRescue" type="number" value="1000" class="w-16 bg-slate-900 border border-slate-700 rounded px-2 py-1 text-white" /></label>
+        <button onclick="loadEvaluation()" class="px-3 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white font-semibold">Re-Evaluate</button>
+      </div>
+    </section>
+
+    <!-- 6 Research KPIs -->
+    <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+      <div class="glass rounded-xl p-4">
+        <div class="text-xs text-slate-400 uppercase">GBDT Accuracy</div>
+        <div id="kpiAcc" class="text-2xl font-bold text-white mt-1">--%</div>
+        <div id="kpiAccDelta" class="text-[11px] text-emerald-400 mt-1">5-Fold CV: --%</div>
+      </div>
+      <div class="glass rounded-xl p-4">
+        <div class="text-xs text-slate-400 uppercase">Macro F1-Score</div>
+        <div id="kpiF1" class="text-2xl font-bold text-blue-400 mt-1">--%</div>
+        <div id="kpiPR" class="text-[11px] text-slate-400 mt-1">P: --% | R: --%</div>
+      </div>
+      <div class="glass rounded-xl p-4">
+        <div class="text-xs text-slate-400 uppercase">Critical Fulfillment</div>
+        <div id="kpiCrit" class="text-2xl font-bold text-rose-400 mt-1">--%</div>
+        <div id="kpiCritFifo" class="text-[11px] text-slate-400 mt-1">FIFO: --%</div>
+      </div>
+      <div class="glass rounded-xl p-4">
+        <div class="text-xs text-slate-400 uppercase">Allocation Success</div>
+        <div id="kpiSucc" class="text-2xl font-bold text-emerald-400 mt-1">--%</div>
+        <div id="kpiSuccFifo" class="text-[11px] text-slate-400 mt-1">FIFO: --%</div>
+      </div>
+      <div class="glass rounded-xl p-4">
+        <div class="text-xs text-slate-400 uppercase">Resource Utilization</div>
+        <div id="kpiUtil" class="text-2xl font-bold text-amber-400 mt-1">--%</div>
+        <div class="text-[11px] text-slate-400 mt-1">Across 3 Depots</div>
+      </div>
+      <div class="glass rounded-xl p-4">
+        <div class="text-xs text-slate-400 uppercase">Avg Match Latency</div>
+        <div id="kpiLat" class="text-2xl font-bold text-purple-400 mt-1">-- ms</div>
+        <div class="text-[11px] text-slate-400 mt-1">Per Incident</div>
+      </div>
+    </section>
+
+    <!-- Charts Row -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="glass rounded-xl p-5">
+        <h2 class="text-sm font-semibold text-white">Model Benchmark Comparison (%)</h2>
+        <p class="text-xs text-slate-400 mb-3">Gradient Boosting vs. Random Forest vs. Weighted Rule</p>
+        <div class="h-56"><canvas id="modelChart"></canvas></div>
+      </div>
+      <div class="glass rounded-xl p-5">
+        <h2 class="text-sm font-semibold text-white">GBDT Feature Importance (%)</h2>
+        <p class="text-xs text-slate-400 mb-3">Learned contribution of engineered & domain factors</p>
+        <div class="h-56"><canvas id="featChart"></canvas></div>
+      </div>
+      <div class="glass rounded-xl p-5">
+        <h2 class="text-sm font-semibold text-white">Critical-Case Survival & Dispatch</h2>
+        <p class="text-xs text-slate-400 mb-3">Proposed Priority Matching vs. FIFO Queue</p>
+        <div class="h-56"><canvas id="opsChart"></canvas></div>
+      </div>
+    </section>
+
+    <!-- Confusion Matrix & Per-Class Table -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="glass rounded-xl p-5">
+        <h2 id="cmHeading" class="text-sm font-semibold text-white mb-1">4×4 Confusion Matrix (Test Set, N=180)</h2>
+        <p class="text-xs text-slate-400 mb-3">Rows: Ground-Truth Severity | Columns: GBDT Predicted Tier</p>
+        <table id="cmTable" class="w-full text-xs text-center border-collapse"></table>
+      </div>
+      <div class="glass rounded-xl p-5">
+        <h2 class="text-sm font-semibold text-white mb-1">Per-Class Classification Report</h2>
+        <p class="text-xs text-slate-400 mb-3">Precision, Recall, F1-Score, and Test Support per Severity Tier</p>
+        <table id="classTable" class="w-full text-xs text-left border-collapse"></table>
+      </div>
+    </section>
+
+    <!-- Dataset Explorer & Model Predictions Table -->
+    <section class="glass rounded-xl p-5">
+      <div class="flex items-center justify-between mb-3">
+        <div class="flex gap-2">
+          <button id="tabPred" onclick="switchTab('pred')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white">Test Set ML Predictions & Matching (Top 40)</button>
+          <button id="tabRaw" onclick="switchTab('raw')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300">Raw Benchmark Dataset Preview (Top 50)</button>
+        </div>
+        <span class="text-xs text-slate-400">Sorted by GBDT Priority Probability</span>
+      </div>
+      <div class="overflow-x-auto max-h-96 overflow-y-auto">
+        <table id="dataTable" class="w-full text-xs text-left border-collapse"></table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let evalData = null;
+    let activeTab = 'pred';
+    let charts = {};
+
+    const badge = {
+      Critical: 'bg-rose-500/15 text-rose-400 border-rose-500/30',
+      High: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+      Medium: 'bg-sky-500/15 text-sky-400 border-sky-500/30',
+      Low: 'bg-slate-500/15 text-slate-300 border-slate-500/30',
+      Allocated: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
+      Partial: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+      Unfulfilled: 'bg-rose-500/15 text-rose-400 border-rose-500/30',
+    };
+
+    function initCharts() {
+      Chart.defaults.color = '#94a3b8';
+      Chart.defaults.borderColor = 'rgba(51, 65, 85, 0.4)';
+
+      charts.model = new Chart(document.getElementById('modelChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Accuracy', 'Precision', 'Recall', 'Macro F1'],
+          datasets: [
+            { label: 'Gradient Boosting', data: [0,0,0,0], backgroundColor: '#3b82f6', borderRadius: 4 },
+            { label: 'Random Forest', data: [0,0,0,0], backgroundColor: '#10b981', borderRadius: 4 },
+            { label: 'Weighted Rule', data: [0,0,0,0], backgroundColor: '#64748b', borderRadius: 4 },
+          ],
+        },
+        options: { responsive: true, maintainAspectRatio: false, scales: { y: { min: 50, max: 100 } } },
+      });
+
+      charts.feat = new Chart(document.getElementById('featChart'), {
+        type: 'bar',
+        data: {
+          labels: [],
+          datasets: [{ label: 'Importance (%)', data: [], backgroundColor: '#8b5cf6', borderRadius: 4 }],
+        },
+        options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false },
+      });
+
+      charts.ops = new Chart(document.getElementById('opsChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Critical-Tier Fulfillment (%)', 'Overall Allocation Success (%)'],
+          datasets: [
+            { label: 'GBDT + Priority Match', data: [0, 0], backgroundColor: '#f43f5e', borderRadius: 5 },
+            { label: 'FIFO Baseline', data: [0, 0], backgroundColor: '#475569', borderRadius: 5 },
+          ],
+        },
+        options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true, max: 100 } } },
+      });
+    }
+
+    async function loadEvaluation() {
+      const med = document.getElementById('capMed').value;
+      const food = document.getElementById('capFood').value;
+      const rescue = document.getElementById('capRescue').value;
+      const res = await fetch(`/api/evaluate?medical=${med}&food=${food}&rescue=${rescue}`);
+      evalData = await res.json();
+
+      const ds = evalData.dataset_summary;
+      const gb = evalData.models.gradient_boosting;
+      const rf = evalData.models.random_forest;
+      const rl = evalData.models.weighted_rule;
+      const op = evalData.operational;
+
+      document.getElementById('dsTotal').textContent = `${ds.total_records} incidents`;
+      document.getElementById('dsSplit').textContent = `${ds.train_records} train / ${ds.test_records} test`;
+      document.getElementById('cmHeading').textContent = `4×4 Confusion Matrix (Test Set, N=${ds.test_records})`;
+
+      document.getElementById('kpiAcc').textContent = `${gb.accuracy}%`;
+      document.getElementById('kpiAccDelta').textContent = `5-Fold CV: ${gb.cv_mean}% ± ${gb.cv_std}%`;
+      document.getElementById('kpiF1').textContent = `${gb.macro_f1}%`;
+      document.getElementById('kpiPR').textContent = `P: ${gb.macro_precision}% | R: ${gb.macro_recall}%`;
+      document.getElementById('kpiCrit').textContent = `${op.critical_fulfillment_rate}%`;
+      document.getElementById('kpiCritFifo').textContent = `FIFO: ${op.fifo_critical_rate}%`;
+      document.getElementById('kpiSucc').textContent = `${op.allocation_success_rate}%`;
+      document.getElementById('kpiSuccFifo').textContent = `FIFO: ${op.fifo_success_rate}%`;
+      document.getElementById('kpiUtil').textContent = `${op.resource_utilization}%`;
+      document.getElementById('kpiLat').textContent = `${op.avg_latency_ms} ms`;
+
+      charts.model.data.datasets[0].data = [gb.accuracy, gb.macro_precision, gb.macro_recall, gb.macro_f1];
+      charts.model.data.datasets[1].data = [rf.accuracy, rf.macro_precision, rf.macro_recall, rf.macro_f1];
+      charts.model.data.datasets[2].data = [rl.accuracy, rl.macro_precision, rl.macro_recall, rl.macro_f1];
+      charts.model.update();
+
+      charts.feat.data.labels = evalData.feature_importance.map(f => f.feature);
+      charts.feat.data.datasets[0].data = evalData.feature_importance.map(f => f.importance);
+      charts.feat.update();
+
+      charts.ops.data.datasets[0].data = [op.critical_fulfillment_rate, op.allocation_success_rate];
+      charts.ops.data.datasets[1].data = [op.fifo_critical_rate, op.fifo_success_rate];
+      charts.ops.update();
+
+      const tiers = ['Critical', 'High', 'Medium', 'Low'];
+      let cmHtml = `<thead><tr class="border-b border-slate-800 text-slate-400"><th class="py-2 text-left">Actual \\ Pred</th>` +
+        tiers.map(t => `<th class="py-2">${t}</th>`).join('') + `</tr></thead><tbody>`;
+      tiers.forEach((t, r) => {
+        cmHtml += `<tr class="border-b border-slate-800/50"><th class="py-2 text-left text-slate-300">${t}</th>` +
+          gb.confusion_matrix[r].map((v, c) => {
+            const cls = r === c && v > 0 ? 'bg-blue-500/20 text-blue-300 font-bold rounded' : 'text-slate-400';
+            return `<td class="py-2 ${cls}">${v}</td>`;
+          }).join('') + `</tr>`;
+      });
+      document.getElementById('cmTable').innerHTML = cmHtml + '</tbody>';
+
+      document.getElementById('classTable').innerHTML = `
+        <thead><tr class="border-b border-slate-800 text-slate-400">
+          <th class="py-2">Severity Tier</th><th class="py-2">Precision</th><th class="py-2">Recall</th><th class="py-2">F1-Score</th><th class="py-2">Support</th>
+        </tr></thead><tbody>` +
+        tiers.map(t => {
+          const m = gb.per_class[t];
+          return `<tr class="border-b border-slate-800/50">
+            <td class="py-2 font-semibold text-white">${t}</td>
+            <td class="py-2">${m.precision}%</td>
+            <td class="py-2">${m.recall}%</td>
+            <td class="py-2 text-blue-400 font-bold">${m.f1_score}%</td>
+            <td class="py-2 text-slate-400">${m.support}</td>
+          </tr>`;
+        }).join('') + `</tbody>`;
+
+      renderTable();
+    }
+
+    function switchTab(tab) {
+      activeTab = tab;
+      document.getElementById('tabPred').className = tab === 'pred'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white'
+        : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300';
+      document.getElementById('tabRaw').className = tab === 'raw'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white'
+        : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300';
+      renderTable();
+    }
+
+    function renderTable() {
+      if (!evalData) return;
+      if (activeTab === 'pred') {
+        document.getElementById('dataTable').innerHTML = `
+          <thead class="sticky top-0 bg-slate-900 text-slate-400 border-b border-slate-800">
+            <tr>
+              <th class="py-2 px-2">ID</th><th class="py-2 px-2">Disaster</th><th class="py-2 px-2">Domain Score</th>
+              <th class="py-2 px-2">ML Priority Prob</th><th class="py-2 px-2">Ground Truth</th><th class="py-2 px-2">GBDT Predicted</th>
+              <th class="py-2 px-2">Allocated / Need</th><th class="py-2 px-2">Status</th>
+            </tr>
+          </thead><tbody>` +
+          evalData.test_predictions.map(r => `
+            <tr class="border-b border-slate-800/50">
+              <td class="py-2 px-2 font-mono text-slate-400">${r.incident_id}</td>
+              <td class="py-2 px-2 text-white">${r.disaster_type}</td>
+              <td class="py-2 px-2 text-slate-300">${r.domain_priority_score}</td>
+              <td class="py-2 px-2 font-bold text-blue-400">${r.ml_priority_prob}%</td>
+              <td class="py-2 px-2"><span class="px-2 py-0.5 rounded-full border text-[11px] ${badge[r.ground_truth_severity]}">${r.ground_truth_severity}</span></td>
+              <td class="py-2 px-2"><span class="px-2 py-0.5 rounded-full border text-[11px] ${badge[r.predicted_severity]}">${r.predicted_severity}</span></td>
+              <td class="py-2 px-2 text-slate-300">${r.allocated_qty} / ${r.required_qty} (${r.required_resource})</td>
+              <td class="py-2 px-2"><span class="px-2 py-0.5 rounded-full border text-[11px] ${badge[r.status]}">${r.status}</span></td>
+            </tr>`).join('') + `</tbody>`;
+      } else {
+        document.getElementById('dataTable').innerHTML = `
+          <thead class="sticky top-0 bg-slate-900 text-slate-400 border-b border-slate-800">
+            <tr>
+              <th class="py-2 px-2">ID</th><th class="py-2 px-2">Disaster</th><th class="py-2 px-2">Threat</th>
+              <th class="py-2 px-2">Affected Pop</th><th class="py-2 px-2">Vulnerability</th><th class="py-2 px-2">Urgency (hrs)</th>
+              <th class="py-2 px-2">Composite Score</th><th class="py-2 px-2">Ground Truth</th>
+            </tr>
+          </thead><tbody>` +
+          evalData.full_dataset_preview.map(r => `
+            <tr class="border-b border-slate-800/50">
+              <td class="py-2 px-2 font-mono text-slate-400">${r.incident_id}</td>
+              <td class="py-2 px-2 text-white">${r.disaster_type}</td>
+              <td class="py-2 px-2">${r.threat_level}</td>
+              <td class="py-2 px-2">${r.affected_population.toLocaleString()}</td>
+              <td class="py-2 px-2">${r.vulnerability_index}</td>
+              <td class="py-2 px-2">${r.time_urgency_hrs}h</td>
+              <td class="py-2 px-2 font-semibold text-blue-400">${r.domain_priority_score}</td>
+              <td class="py-2 px-2"><span class="px-2 py-0.5 rounded-full border text-[11px] ${badge[r.ground_truth_severity]}">${r.ground_truth_severity}</span></td>
+            </tr>`).join('') + `</tbody>`;
+      }
+    }
+
+    async function regenerateDataset(samples) {
+      await fetch('/api/regenerate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ samples, seed: Math.floor(Math.random() * 1000) }),
+      });
+      loadEvaluation();
+    }
+
+    async function uploadCSV(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const fd = new FormData();
+      fd.append('file', file);
+      const res = await fetch('/api/upload_csv', { method: 'POST', body: fd });
+      const data = await res.json();
+      if (data.error) alert(data.error);
+      else loadEvaluation();
+    }
+
+    function copyLatex() {
+      if (!evalData) return;
+      const gb = evalData.models.gradient_boosting;
+      const rf = evalData.models.random_forest;
+      const rl = evalData.models.weighted_rule;
+      const latex = `\\begin{table}[htbp]
+\\caption{Comparative Classification Performance on Disaster Relief Benchmark ($N=${evalData.dataset_summary.total_records}$)}
+\\begin{center}
+\\begin{tabular}{|l|c|c|c|c|}
+\\hline
+\\textbf{Model} & \\textbf{Accuracy} & \\textbf{Precision} & \\textbf{Recall} & \\textbf{Macro F1} \\\\
+\\hline
+Weighted Rule Baseline & ${rl.accuracy}\\% & ${rl.macro_precision}\\% & ${rl.macro_recall}\\% & ${rl.macro_f1}\\% \\\\
+Random Forest & ${rf.accuracy}\\% & ${rf.macro_precision}\\% & ${rf.macro_recall}\\% & ${rf.macro_f1}\\% \\\\
+\\textbf{Proposed GBDT Model} & \\textbf{${gb.accuracy}\\%} & \\textbf{${gb.macro_precision}\\%} & \\textbf{${gb.macro_recall}\\%} & \\textbf{${gb.macro_f1}\\%} \\\\
+\\hline
+\\end{tabular}
+\\end{center}
+\\end{table}`;
+      navigator.clipboard.writeText(latex);
+      alert('IEEE Model Comparison LaTeX table copied!');
+    }
+
+    initCharts();
+    loadEvaluation();
+  </script>
+</body>
+</html>
